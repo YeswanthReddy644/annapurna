@@ -1,0 +1,5 @@
+{
+  "name": "Annapurna Homely Food",
+  "description": "A comprehensive food ordering and management platform featuring separate Admin and User dashboards, menu management, PDF order exports, and WhatsApp notifications.",
+  "requestFramePermissions": []
+}
